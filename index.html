@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">Portfolio</div>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+
+        <div class="home-text">
+            <h1>Hello, I'm Mariammal</h1>
+            <h2>Aspiring QA Tester & Front-End Developer</h2>
+            <p>Passionate about building responsive web applications and ensuring software quality through effective testing.</p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+ </section>
+ <!----ABOUT ME-->
+
+<section id="about" class="about">
+ <div class="about-overlay">
+  <div class="about-content">
+    <h2>About Me</h2>
+    <p>
+                Hello! I'm Mariammal, an aspiring Software Tester and Front-End Developer.
+                I have knowledge of HTML, CSS, JavaScript, and GitHub. I enjoy
+                creating responsive websites and learning new technologies.
+
+                I have worked on projects such as a Job Application Tracker and a Resume
+                Builder. My goal is to start my career in the IT industry and continuously
+                improve my technical and professional skills.
+
+                Apart from technology, I enjoy drawing, exploring new ideas, and learning
+                new things every day.
+    </p>
+ </div>
+  </div>
+</section>
+<!-- SKILLS -->
+           
+<section id="skills">
+
+    <h2 class="skills-title">My Skills</h2>
+
+    <div class="skill-buttons">
+
+        <button onclick="showSkill('canva')">
+            Canva Designer
+        </button>
+
+        <button onclick="showSkill('qa')">
+            QA Tester
+        </button>
+
+        <button onclick="showSkill('frontend')">
+            Frontend Developer
+        </button>
+
+    </div>
+
+    <!-- Canva -->
+    <div id="canva" class="skill-content active">
+
+        <h3>🎨 Canva Designer</h3>
+
+        <img src="ICE CREAM.png" alt="Canva">
+
+        <p>
+            I create visually appealing designs using Canva, including posters, banners, social media posts, and promotional content. I focus on creating clean, creative, and engaging designs that effectively communicate ideas and attract attention.
+        </p>
+
+    </div>
+
+    <!-- QA -->
+    <div id="qa" class="skill-content">
+
+        <h3>🧪 QA Tester</h3>
+        <h2>Bug Report</h2>
+        <img src="bug report 1.png" alt="QA Testing">
+        <h2>Test Case</h2>
+        <img src="Test Case 1.png" alt="QA Testing">
+
+        <p>
+            I have knowledge of Manual Testing, Test Case Creation, Bug Reporting, SDLC, and STLC concepts. I am passionate about ensuring software quality by identifying defects, documenting issues, and improving the overall user experience through effective testing practices.
+        </p>
+
+    </div>
+
+    <!-- Frontend -->
+    <div id="frontend" class="skill-content">
+
+        <h3>💻 Frontend Developer</h3>
+
+        <img src="home.png" alt="Frontend">
+
+        <p>
+            I have experience building responsive and user-friendly websites using HTML, CSS, and JavaScript. I enjoy creating modern web interfaces, improving user experience, and developing applications that work smoothly across different devices and screen sizes.
+        </p>
+    </div>
+</section>
+
+<!---PROJECT-->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <!-- Project 1 -->
+
+    <div class="project">
+
+        <img src="to-do-list screenshot1.png" alt="Job Application Tracker">
+        <img src="to-do-list screenshot2.png" alt="Job Application Tracker">
+        <h3>Job Application Tracker</h3>
+        <p>
+            I developed a Job Application Tracker to help users organize and manage their job search process. The application allows users to track applications, monitor interview progress, and manage application statuses efficiently through a simple and user-friendly interface.
+        </p>
+
+    </div>
+
+    <!-- Project 2 -->
+
+    <div class="project">
+        <img src="home.png"alt="Resume Builder">
+        <img src="home1.png" alt="Resume Builder">
+        <img src="home2.png" alt="Resume Builder">
+        
+
+
+        <h3>Resume Builder</h3>
+
+        <p>
+            I developed a Resume Builder application that enables users to create professional resumes quickly and easily. The project provides a structured format for entering personal, educational, and professional details, helping users generate well-organized resumes.
+        </p>
+    </div>
+
+</section>
+<!---CONTACT-->
+<section id="contact">
+
+    <div class="contact-container">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            Thank you for visiting my portfolio. I am always open to discussing new opportunities, collaborations, and exciting projects. Feel free to contact me through email, LinkedIn, or GitHub. I look forward to connecting with you.
+        </p>
+
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <h3>📧 Email</h3>
+                <p>gmariammal04@gmail.com</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>📱 Phone</h3>
+                <p>7708312593</p>
+            </div>
+
+            <div class="contact-card">
+                <h3>💼 LinkedIn</h3>
+                <a href="https://www.linkedin.com/in/mariammal-g-8534aa40b/" target="_blank">
+                    View Profile
+                </a>
+            </div>
+
+            <div class="contact-card">
+                <h3>💻 GitHub</h3>
+                <a href="https://github.com/Mariammal4" target="_blank">
+                    View GitHub
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
